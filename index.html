@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitLearn • Interactive Git Training</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="site-header" role="banner">
+      <div class="brand">
+        <span class="logo">></span>
+        <span class="brand-name">GitLearn</span>
+      </div>
+    </header>
+
+    <main>
+      <!-- Hero with terminal and background image/gradient -->
+      <section class="hero" aria-label="Hero">
+        <div class="hero-content">
+          <h1 class="hero-title">Learn Git the fun way</h1>
+          <p class="hero-subtitle">
+            Master essential Git commands with an interactive, terminal-inspired
+            experience. All in your browser. No backend required.
+          </p>
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="course.html">Start Course</a>
+            <a class="btn btn-secondary" href="quiz.html">Take Quiz</a>
+          </div>
+        </div>
+        <div class="terminal" aria-label="Demo Terminal">
+          <div class="terminal-header">
+            <span class="dot dot-red" aria-hidden="true"></span>
+            <span class="dot dot-yellow" aria-hidden="true"></span>
+            <span class="dot dot-green" aria-hidden="true"></span>
+            <span class="terminal-title">bash — gitlearn</span>
+          </div>
+          <div class="terminal-body" id="heroTerminal" aria-live="polite"></div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer" role="contentinfo">
+      <nav class="footer-nav" aria-label="Footer">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="course.html" class="nav-link">Course</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="progress.html" class="nav-link">Progress</a>
+      </nav>
+    </footer>
+
+    <script src="./src/data.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

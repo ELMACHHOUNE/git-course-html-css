@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitLearn • Quiz</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <span class="logo">></span>
+        <span class="brand-name">GitLearn</span>
+      </div>
+    </header>
+
+    <main class="page">
+      <h2 class="section-title">Quick Quiz: Git Commands</h2>
+      <form id="quizForm" class="quiz">
+        <div class="question">
+          <h3>1) Which command initializes a new Git repository?</h3>
+          <label><input type="radio" name="q1" value="0" /> git start</label
+          ><br />
+          <label><input type="radio" name="q1" value="1" /> git init</label
+          ><br />
+          <label><input type="radio" name="q1" value="2" /> git new</label>
+        </div>
+        <div class="question">
+          <h3>2) Which command stages all changes in the current directory?</h3>
+          <label><input type="radio" name="q2" value="0" /> git stage *</label
+          ><br />
+          <label><input type="radio" name="q2" value="1" /> git add .</label
+          ><br />
+          <label><input type="radio" name="q2" value="2" /> git push</label>
+        </div>
+        <div class="question">
+          <h3>3) What does 'git status' show?</h3>
+          <label
+            ><input type="radio" name="q3" value="0" /> Remote branches
+            only</label
+          ><br />
+          <label
+            ><input type="radio" name="q3" value="1" /> Staged and unstaged
+            changes</label
+          ><br />
+          <label><input type="radio" name="q3" value="2" /> List of tags</label>
+        </div>
+        <div class="question">
+          <h3>4) How do you create a branch named 'dev'?</h3>
+          <label
+            ><input type="radio" name="q4" value="0" /> git branch dev</label
+          ><br />
+          <label><input type="radio" name="q4" value="1" /> git new dev</label
+          ><br />
+          <label
+            ><input type="radio" name="q4" value="2" /> git create-branch
+            dev</label
+          >
+        </div>
+        <div class="quiz-actions">
+          <button type="button" id="submitQuiz" class="btn btn-primary">
+            Submit
+          </button>
+        </div>
+      </form>
+    </main>
+
+    <footer class="site-footer">
+      <nav class="footer-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="course.html" class="nav-link">Course</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="progress.html" class="nav-link">Progress</a>
+      </nav>
+    </footer>
+
+    <script src="./src/data.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

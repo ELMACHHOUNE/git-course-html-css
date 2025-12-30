@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitLearn • Course</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <span class="logo">></span>
+        <span class="brand-name">GitLearn</span>
+      </div>
+    </header>
+
+    <main class="page">
+      <h2 class="section-title">Git Basics</h2>
+      <p class="muted">
+        Click a lesson to practice its command, then run it in the terminal box.
+      </p>
+
+      <div class="lesson-list">
+        <!-- Rendered statically for now; ids correlate to data.js -->
+        <div class="card lesson-card" data-id="init">
+          <h3>Initialize a repository</h3>
+          <p>Create a new Git repository in your current folder.</p>
+          <span class="badge">Pending</span>
+        </div>
+        <div class="card lesson-card" data-id="status">
+          <h3>Check repository status</h3>
+          <p>See what's changed and what's staged.</p>
+          <span class="badge">Pending</span>
+        </div>
+        <div class="card lesson-card" data-id="add">
+          <h3>Stage changes</h3>
+          <p>Add files to the staging area.</p>
+          <span class="badge">Pending</span>
+        </div>
+        <div class="card lesson-card" data-id="commit">
+          <h3>Commit your work</h3>
+          <p>Save staged changes with a message.</p>
+          <span class="badge">Pending</span>
+        </div>
+        <div class="card lesson-card" data-id="branch">
+          <h3>Create a branch</h3>
+          <p>Start a new line of development.</p>
+          <span class="badge">Pending</span>
+        </div>
+        <div class="card lesson-card" data-id="checkout">
+          <h3>Switch branches</h3>
+          <p>Move to the new branch.</p>
+          <span class="badge">Pending</span>
+        </div>
+      </div>
+
+      <h3 id="currentLesson" style="margin-top: 24px">Now practicing: ...</h3>
+      <div class="terminal" style="margin-top: 12px">
+        <div class="terminal-header">
+          <span class="dot dot-red" aria-hidden="true"></span>
+          <span class="dot dot-yellow" aria-hidden="true"></span>
+          <span class="dot dot-green" aria-hidden="true"></span>
+          <span class="terminal-title">practice — gitlearn</span>
+        </div>
+        <div class="terminal-body" id="courseTerminal"></div>
+      </div>
+
+      <div class="practice">
+        <div class="input-row">
+          <input
+            id="commandInput"
+            class="input"
+            placeholder="Type command here, e.g. git init"
+          />
+          <button id="runBtn" class="btn btn-run">Run</button>
+        </div>
+        <div class="practice-output" id="practiceOutput"></div>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <nav class="footer-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="course.html" class="nav-link">Course</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="progress.html" class="nav-link">Progress</a>
+      </nav>
+    </footer>
+
+    <script src="./src/data.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>

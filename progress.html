@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GitLearn • Progress</title>
+    <link rel="stylesheet" href="./style.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="brand">
+        <span class="logo">></span>
+        <span class="brand-name">GitLearn</span>
+      </div>
+    </header>
+
+    <main class="page">
+      <h2 class="section-title">Your Progress</h2>
+      <div class="progress-grid">
+        <div class="card">
+          <h3>Lessons</h3>
+          <p id="progressLessons">0 lessons completed</p>
+        </div>
+        <div class="card">
+          <h3>Quiz History</h3>
+          <div id="progressQuizzes"></div>
+        </div>
+      </div>
+
+      <div style="margin-top: 16px">
+        <button id="resetProgress" class="btn btn-secondary">Reset All</button>
+      </div>
+    </main>
+
+    <footer class="site-footer">
+      <nav class="footer-nav">
+        <a href="index.html" class="nav-link">Home</a>
+        <a href="course.html" class="nav-link">Course</a>
+        <a href="quiz.html" class="nav-link">Quiz</a>
+        <a href="progress.html" class="nav-link">Progress</a>
+      </nav>
+    </footer>
+
+    <script src="./src/data.js"></script>
+    <script src="./script.js"></script>
+  </body>
+</html>
